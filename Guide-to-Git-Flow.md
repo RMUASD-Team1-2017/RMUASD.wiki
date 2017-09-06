@@ -22,5 +22,26 @@ Create a new branch by using the git command line tool, and give it the name iss
 Remember to branch out from develop.
 
 ```bash
-git checkout -b iss10/test_issue develop)
+git checkout -b iss10/test_issue develop
 ```
+
+Do some work on your branch, adding and editing files.
+To commit and push your changes do the following.
+
+Add files/changes. (Please avoid using *)
+```bash
+git add files_or_folders
+```
+
+Commit them with an appropriate message.
+```bash
+git commit -m "Changed this and that"
+```
+
+The first time you push to the remote you need to do the following.
+Otherwise you can just do a regular 'git push'.
+```bash
+git push --set-upstream origin iss10/test_issue
+```
+
+
