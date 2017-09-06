@@ -1,0 +1,23 @@
+This guide is made to help users commit their work to the git repository.
+We are following a structure similar to the one found here: http://nvie.com/posts/a-successful-git-branching-model/
+
+# Setup
+Be sure you have followed the guide in "Setup", and have the repositories up and running.
+
+# General Flow
+Say you want to do some work on the project, then you simply have to follow these steps...
+
+## Add Issue
+1. Go to the repository at Github.com: https://github.com/RMUASD-Team1-2017/RMUASD
+2. Click on the Issue tab in the top. 
+3. If the issue is already open and it is software based, continue to "Make Branch".
+4. To create a new issue, click on the "New Issue" button to the right.
+5. Write a title that briefly explains the issue, and follow it up with a more detailed description.
+6. Remember to assign it if possible, and add appropriate labels. See Issue #10 for example.
+7. If the issue is software based, make a branch.
+
+## Make Branch
+Open a terminal and cd into the repository.
+Create a new branch by using the git command line tool, and give it the name iss<issue number>/simple_name.
+Remember to branch out from develop.
+    git checkout -b iss10/test_issue develop
