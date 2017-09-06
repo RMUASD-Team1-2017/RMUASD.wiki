@@ -56,3 +56,16 @@ Complete by clicking the button "Create pull request".
 
 On the following site, wait for the checks to pass (thanks Stefan).
 When everything is green, the request is ready to merge. If you are sure there is no problem, go ahead and merge the pull request. Otherwise you can ask someone else to review the request before merging.
+
+After the merge is done, remember to delete the branch both locally and remotely.
+To delete the branch you can either use the button that comes up at the webpage when you complete the merge, or do the following through a terminal and git commands.
+
+Delete branch remotely.
+```bash
+git push -d origin iss10/test_issue
+```
+
+Delete branch remotely.
+```bash
+git branch -d iss10/test_issue
+```
