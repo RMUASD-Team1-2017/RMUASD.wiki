@@ -1,6 +1,9 @@
 This guide is made to help users commit their work to the git repository.
 We are following a structure similar to the one found here: http://nvie.com/posts/a-successful-git-branching-model/
 
+# Important notice
+Never push to the remote with -f or --force unless you absolutely know what you are doing! If you are reading this guide, it probably means that you should not even consider doing this. If you do this, you potentially delete other peoples work with no possibility for recovery.
+
 # Setup
 Be sure you have followed the guide in "Setup", and have the repositories up and running.
 
@@ -32,8 +35,21 @@ Add files/changes. (Please avoid using *)
 ```bash
 git add files_or_folders
 ```
+If you want to remove files, remember to do it using Git
+```bash
+git rm somefile
+```
 
-Commit them with an appropriate message.
+You can see which files have been changed, and if they are staged for commit using status
+```bash
+git status
+```
+If you want to see which edits was made since last commit simply do
+```bash
+git diff
+```
+
+Commit with an appropriate message.
 ```bash
 git commit -m "Changed this and that"
 ```
@@ -68,4 +84,20 @@ git push -d origin iss10/test_issue
 Delete branch remotely.
 ```bash
 git branch -d iss10/test_issue
+```
+
+## Stashing changes
+If you have made some changes, but wants to discard them and return to the last commit, simply stash the changes
+```bash
+git stash
+```
+
+If you regret later you can return to the state of your stash
+List stashes with
+```bash
+git stash list
+```
+And return to the stash
+```bash
+git stash apply <stashname>
 ```
