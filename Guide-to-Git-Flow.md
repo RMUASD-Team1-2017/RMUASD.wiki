@@ -44,4 +44,15 @@ Otherwise you can just do a regular 'git push'.
 git push --set-upstream origin iss10/test_issue
 ```
 
+## Merge feature back to develop
+When you are done with your work and the feature is now working (issue solved), you can merge the changes back to develop.
 
+Go to the repository on github.com: https://github.com/RMUASD-Team1-2017/RMUASD
+Click on the button "New pull request" which is located to the right of the branch dropdown menu.
+
+Now choose develop as base and compare it with your own branch. (base: develop ... compare: iss10/test_issue)
+Write a title for the merge, and write a comment if necessary.
+Complete by clicking the button "Create pull request".
+
+On the following site, wait for the checks to pass (thanks Stefan).
+When everything is green, the request is ready to merge. If you are sure there is no problem, go ahead and merge the pull request. Otherwise you can ask someone else to review the request before merging.
