@@ -20,4 +20,6 @@ Say you want to do some work on the project, then you simply have to follow thes
 Open a terminal and cd into the repository.
 Create a new branch by using the git command line tool, and give it the name iss<issue number>/simple_name.
 Remember to branch out from develop.
-(git checkout -b iss10/test_issue develop)
+'''bash
+git checkout -b iss10/test_issue develop)
+'''
