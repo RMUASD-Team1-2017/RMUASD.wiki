@@ -5,7 +5,7 @@ We use a python wrapper around OpenWeatherMap (see https://github.com/csparpa/py
 
      `weather_conditions = max_ok_wind_speed - current_wind_speed`
 
-If it is too windy for the drone to fly (i.e. `current_wind_speed > max_ok_wind_speed`), weather conditions is set to a prohibitively high value.
+If it is too windy for the drone to fly (i.e. `current_wind_speed > max_ok_wind_speed`), weather_conditions is set to a prohibitively high value.
 
 2. obstacle_conditions:
 This takes into account the number of trees, the number of golfers, and the number of any other random obstacles (e.g. big flags/pylons) that may be around. As we have no way (yet, or maybe ever) of getting a live update on the number of golfers, it is set to zero.
