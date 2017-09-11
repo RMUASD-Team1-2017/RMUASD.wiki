@@ -30,7 +30,7 @@ Or:
 
 And make again
 
-## Startup
+## Run
 
 Just run the make file in order to launch gazebo
 
