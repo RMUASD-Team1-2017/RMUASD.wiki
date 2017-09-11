@@ -14,6 +14,8 @@ To get the django server up and running, follow these instructions:
 `virtualenv -p /usr/bin/python3.6`~/django_venv
 * source the virtualenv
 `source ~/django_venv/bin/activate`
+* install requirements
+` pip install -r requirements.txt`
 * Run the Django server from where you cloned the code to
 `python manage.py runserver`
 You can now access the server on 127.0.0.1:8000
