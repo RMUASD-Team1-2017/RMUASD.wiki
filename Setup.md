@@ -42,6 +42,8 @@ Just run the make file in order to launch gazebo
 
     sudo apt-get install ros-kinetic-mavlink ros-kinetic-mavros ros-kinetic-mavros-*
 
+    cd <workspace>
+
     git clone https://github.com/mavlink/mavros
     git clone https://github.com/ros-controls/control_toolbox
     git clone https://github.com/ros-controls/realtime_tools
