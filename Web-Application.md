@@ -12,6 +12,8 @@ To get the django server up and running, follow these instructions:
 * Clone the code
 * Set up a virtualenv for the project
 `virtualenv -p /usr/bin/python3.6`~/django_venv
+
+
 * source the virtualenv
 `source ~/django_venv/bin/activate`
 * install requirements
@@ -19,3 +21,20 @@ To get the django server up and running, follow these instructions:
 * Run the Django server from where you cloned the code to
 `python manage.py runserver`
 You can now access the server on 127.0.0.1:8000
+
+
+## Information to show the "user"
+### Need to know
+* Is the drone on the way?
+### Nice to know
+* Current drone position
+* ETA
+
+## Information to show the "control conter"
+### Need to know
+* Status / health of the drone
+* Current position
+* Abort mission (maybe multiple levels of abort)
+* Mission information
+### Nice to know
+* Log of missions
