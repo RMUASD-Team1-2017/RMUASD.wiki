@@ -3,7 +3,7 @@ The risk assessment is our metric-generation method for the overall risk facing 
 1. weather_conditions:
 We use a python wrapper around OpenWeatherMap (see https://github.com/csparpa/pyowm). This takes into account the current wind speed and the maximum wind speed that it is possible for the drone to fly in.
 
-     weather_conditions = max_ok_wind_speed - current_wind_speed
+     `weather_conditions = max_ok_wind_speed - current_wind_speed`
      if too windy:
          set: weather_conditions
 
