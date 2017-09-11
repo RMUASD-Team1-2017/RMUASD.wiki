@@ -1,4 +1,5 @@
 Clone and compile Gazebo
+    
     git clone https://github.com/PX4/Firmware.git
     cd Firmware
     git submodule update --init --recursive
