@@ -48,6 +48,6 @@ Just run the make file in order to launch gazebo
     git clone https://github.com/ros-controls/control_toolbox
     git clone https://github.com/ros-controls/realtime_tools
 
-## Install
+## Run
 
     roslaunch mavros px4.launch fcu_url:="udp://:14540@192.168.1.36:14557"
