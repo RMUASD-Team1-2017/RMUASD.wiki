@@ -1,4 +1,3 @@
-# Concept
 The risk assessment is our metric-generation method for the overall risk facing the drone delivery of the AED. At present, it has the following parameters:
 
 1. weather_conditions:
