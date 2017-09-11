@@ -1,4 +1,6 @@
-Clone and compile Gazebo
+# Gazebo
+
+## Clone and compile Gazebo
     
     git clone https://github.com/PX4/Firmware.git
     cd Firmware
@@ -12,3 +14,8 @@ If the compiler fails try:
 
 And make again
 
+## Startup
+
+Just run the make file in order to launch gazebo
+
+    make posix_sitl_default gazebo
