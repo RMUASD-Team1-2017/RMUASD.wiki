@@ -7,6 +7,8 @@ We use a python wrapper around OpenWeatherMap (see https://github.com/csparpa/py
         rain_conditions = max_operating_rain_intensity - current_rain_intensity
         weather_conditions = 100 - 100*((wind_conditions/max_operating_wind_speed) + (rain_conditions/max_operating_rain_intensity))/2
 
+Weather_conditions will return a value between 0-100, indicative of the percentage proximity to ideal operating conditions. In ideal conditions (i.e. no wind and no rain), it will return 100.
+
 If it is too windy for the drone to fly (i.e. `current_wind_speed > max_operating_wind_speed`), `weather_conditions` is set to a prohibitively high value.
 
 ## 2. Obstacle conditions:
