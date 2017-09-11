@@ -24,6 +24,10 @@ If the compiler fails try:
     cd Tools/sitl_gazebo
     git reset --hard 58fb126
 
+Or:
+
+    sudo apt-get install protobuf-compiler
+
 And make again
 
 ## Startup
@@ -31,3 +35,17 @@ And make again
 Just run the make file in order to launch gazebo
 
     make posix_sitl_default gazebo
+
+# MavRos
+
+## Install
+
+    sudo apt-get install ros-kinetic-mavlink ros-kinetic-mavros ros-kinetic-mavros-*
+
+    git clone https://github.com/mavlink/mavros
+    git clone https://github.com/ros-controls/control_toolbox
+    git clone https://github.com/ros-controls/realtime_tools
+
+## Install
+
+    roslaunch mavros px4.launch fcu_url:="udp://:14540@192.168.1.36:14557"
