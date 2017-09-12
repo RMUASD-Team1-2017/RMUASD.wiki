@@ -1,7 +1,7 @@
 # Table of Contents
 
 ### Overview
-#### [[System Overview|System Overview]]
+[[System Overview|System Overview]]
 
 ### Management
 [[Guide to Git Flow|Guide to Git Flow]]  
@@ -9,5 +9,5 @@
 [[Setup|Setup]]  
 
 ### Program Elements
-#### [[Risk Assessment|Risk Assessment]]
-#### [[Web Application|Web Application]]
+[[Risk Assessment|Risk Assessment]]  
+[[Web Application|Web Application]]  
