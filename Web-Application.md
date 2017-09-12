@@ -46,7 +46,7 @@ You can now access the server on 127.0.0.1:8000
 Describes the current status of the drone, including its position, ETA (if any), state (flying, landed, standby)
 * topic: drone.[id].status
 * exchange: drone
-* payload: json: { 'current_time' : [%Y/%m/%d_%H:%M:%S], 'position' : {latitude' : [lat], 'longtitude' : [lon]}, 'destination' : { 'goal' {latitude' : [lat], 'longtitude' : [lon]}, 'waypoint' : {latitude' : [lat], 'longtitude' : [lon]} }, 'ETA' : [seconds], 'state' : {'mission_id' : [mission_id], 'state' : [the state] '}
+* payload: json: { 'current_time' : [%Y/%m/%d_%H:%M:%S], 'position' : {latitude' : [lat], 'longtitude' : [lon]}, 'destination' : { 'goal' {latitude' : [lat], 'longtitude' : [lon]}, 'waypoint' : {latitude' : [lat], 'longtitude' : [lon]} }, 'ETA' : [seconds], 'state' : {'mission_id' : [mission_id], 'mission_state' : [the state] '}
 
 #### Mission request
 Request a new mission from the mission handler. Upon creating the request, a unique mission id will be created, which relates the mission to the request in subsequent communication.
