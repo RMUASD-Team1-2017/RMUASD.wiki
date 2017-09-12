@@ -5,7 +5,7 @@
 
 ### Management
 [[Guide to Git Flow|Guide to Git Flow]]
-[[Continious Integration|Continious Integration]] 
+[[Continious Integration|Continious Integration]]
 [[Setup|Setup]]
 
 ### Program Elements
