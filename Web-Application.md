@@ -43,7 +43,7 @@ You can now access the server on 127.0.0.1:8000
 (Remember, the payload can have more information than described here, but it must have at least the described keys)
 #### Drone status
 Describes the current status of the drone, including its position, ETA (if any), state (flying, landed, standby)
-* topic: drone.<id>.status
+* topic: drone.[id].status
 * exchange: drone
 * payload: json: { 'current_time' : '%Y/%m/%d_%H:%M:%S', latitude' : <lat>, 'longtitude' : <lon>, ETA' : <seconds>, 'state' : 'the state' }
 
