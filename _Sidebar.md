@@ -7,6 +7,7 @@
 [[Guide to Git Flow|Guide to Git Flow]]  
 [[Continious Integration|Continious Integration]]  
 [[Setup|Setup]]  
+[[SORA Process|SORA Process]]
 
 ### Program Elements
 [[Risk Assessment|Risk Assessment]]  
