@@ -55,7 +55,7 @@ A level determined based on the GRC, ARC and lethality parameter. The levels goe
 A long list of recommendations of different threat barriers (stuff we can do to avoid the UAS goes out of control). Based on the SAIL, the different barriers are labeled with the following: O is Optional, L is recommended with Low robustness, M is recommended with Medium robustness, H is recommended with
 High robustness. 
 
-**7. Feasibility Check **  
+**7. Feasibility Check**  
 With all the above determined, we can now make a feasibility check, to ensure we can achieve the ConOps described. Here it is also time for determining changes to the operation, to maybe lower the SAIL. Example, one might try to move the operation from a populated area, to a sparsely populated area to lower the SAIL and get the whole thing accepted. Or one might implement a parachute or other technicalities to ensure we meet the recommended barriers. 
 
 **8. Verification of robustness and effectiveness of proposed barriers**  
