@@ -28,21 +28,28 @@ The number of fatal injuries to third parties on ground, is chosen as the best p
 ## Steps of SORA (8 in total)
 There exists 8 steps that an applicant needs to go through.
 
-**0.** Initial Evaluation - Veryfi that the operation is feasible, and that no specific exclusions from local authorities are present, and that it is subject to a standard scenario. 
+**0. Initial Evaluation**  
+Veryfi that the operation is feasible, and that no specific exclusions from local authorities are present, and that it is subject to a standard scenario. 
 
-**1.** ConOps Description - collect and provide sufficient technical, operational and human information related to the operation. It's the foundation for the rest of the SORA process and risk assessment.
+**1. ConOps Description**  
+collect and provide sufficient technical, operational and human information related to the operation. It's the foundation for the rest of the SORA process and risk assessment.
 
-**2A.** Determination of the initial UAS Ground Risk Class (GRC) - Determine how risky it is to fly in relation to people on the ground. Small drones over non populated areas are the best, large drones over urban areas the worst.
+**2A. Determination of the initial UAS Ground Risk Class (GRC)**  
+Determine how risky it is to fly in relation to people on the ground. Small drones over non populated areas are the best, large drones over urban areas the worst.
 
-**2B.** Determination of the intrinsic UAS Air Risk Class (ARC) - Same as above, but with other UAVs in the air. Depends on the air traffic density.
+**2B. Determination of the intrinsic UAS Air Risk Class (ARC)**  
+Same as above, but with other UAVs in the air. Depends on the air traffic density.
 
-**3A.** Harm Barriers and GRC adaptation - How harm barriers can decrease Ground Risk. Like, does the drone have a parachute to reduce ground impact or geofencing to ensure it's within bounds. Positive numbers represent increased risk, negative reduced.
+**3A. Harm Barriers and GRC adaptation**  
+How harm barriers can decrease Ground Risk. Like, does the drone have a parachute to reduce ground impact or geofencing to ensure it's within bounds. Positive numbers represent increased risk, negative reduced.
 
-**3B.** Harm Barriers and ARC adaptation - Similar to above, but with Air Risk. Examples could be collision avoidance.
+**3B. Harm Barriers and ARC adaptation**  
+Similar to above, but with Air Risk. Examples could be collision avoidance.
 
-**4.** Lethality Determination - How lethal is the drone if it crashes into people. Three categories, High, Average and Low. Depends on the drone setup, it's material, what blades/rotors it has, etc.
+**4. Lethality Determination**  How lethal is the drone if it crashes into people. Three categories, High, Average and Low. Depends on the drone setup, it's material, what blades/rotors it has, etc.
 
-**5.** Specific Assurance and integrity levels (SAIL) - A level determined based on the GRC, ARC and lethality parameter. The levels goes from 0 to 6, and will indicate if there are further activities required to ensure the operation is commensurate with the proposed ConOps.
+**5. Specific Assurance and integrity levels (SAIL)**  
+A level determined based on the GRC, ARC and lethality parameter. The levels goes from 0 to 6, and will indicate if there are further activities required to ensure the operation is commensurate with the proposed ConOps.
 
 **6. Identification of recommended threat barriers**  
 BLa bla bla  
