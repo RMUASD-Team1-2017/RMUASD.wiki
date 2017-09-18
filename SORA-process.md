@@ -29,7 +29,7 @@ The number of fatal injuries to third parties on ground, is chosen as the best p
 There exists 8 steps that an applicant needs to go through.
 
 **0. Initial Evaluation**  
-Veryfi that the operation is feasible, and that no specific exclusions from local authorities are present, and that it is subject to a standard scenario. 
+Verify that the operation is feasible, and that no specific exclusions from local authorities are present, and that it is subject to a standard scenario. 
 
 **1. ConOps Description**  
 collect and provide sufficient technical, operational and human information related to the operation. It's the foundation for the rest of the SORA process and risk assessment.
@@ -52,5 +52,12 @@ Similar to above, but with Air Risk. Examples could be collision avoidance.
 A level determined based on the GRC, ARC and lethality parameter. The levels goes from 0 to 6, and will indicate if there are further activities required to ensure the operation is commensurate with the proposed ConOps.
 
 **6. Identification of recommended threat barriers**  
-BLa bla bla  
+A long list of recommendations of different threat barriers (stuff we can do to avoid the UAS goes out of control). Based on the SAIL, the different barriers are labeled with the following: O is Optional, L is recommended with Low robustness, M is recommended with Medium robustness, H is recommended with
+High robustness. 
+
+**7. Feasibility Check **  
+With all the above determined, we can now make a feasibility check, to ensure we can achieve the ConOps described. Here it is also time for determining changes to the operation, to maybe lower the SAIL. Example, one might try to move the operation from a populated area, to a sparsely populated area to lower the SAIL and get the whole thing accepted. Or one might implement a parachute or other technicalities to ensure we meet the recommended barriers. 
+
+**8. Verification of robustness and effectiveness of proposed barriers**  
+To ensure that things work as we say they do, we have to verify both robustness and effectiveness of the proposed barriers. This means that example parachutes should be tested, documented and verified, or that the operator has the required education on paper. 
 
