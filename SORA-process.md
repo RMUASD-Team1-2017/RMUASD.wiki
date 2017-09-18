@@ -46,7 +46,8 @@ How harm barriers can decrease Ground Risk. Like, does the drone have a parachut
 **3B. Harm Barriers and ARC adaptation**  
 Similar to above, but with Air Risk. Examples could be collision avoidance.
 
-**4. Lethality Determination**  How lethal is the drone if it crashes into people. Three categories, High, Average and Low. Depends on the drone setup, it's material, what blades/rotors it has, etc.
+**4. Lethality Determination**  
+How lethal is the drone if it crashes into people. Three categories, High, Average and Low. Depends on the drone setup, it's material, what blades/rotors it has, etc.
 
 **5. Specific Assurance and integrity levels (SAIL)**  
 A level determined based on the GRC, ARC and lethality parameter. The levels goes from 0 to 6, and will indicate if there are further activities required to ensure the operation is commensurate with the proposed ConOps.
