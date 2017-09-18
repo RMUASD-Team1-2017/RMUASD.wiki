@@ -44,13 +44,13 @@ You can now access the server on 127.0.0.1:8000
 * If no value is currently valid for some reason (like, no destination when the drone is in the docking station), just send null/None. 
 #### Drone status
 Describes the current status of the drone, including its position, ETA (if any), state (flying, landed, standby)
-* topic: drone.[id].status
+* topic: drone.status
 * exchange: drone
-* payload: json: { 'current_time' : [%Y/%m/%d_%H:%M:%S], 'position' : {latitude' : [lat], 'longtitude' : [lon]}, 'destination' : { 'goal' {latitude' : [lat], 'longtitude' : [lon]}, 'waypoint' : {latitude' : [lat], 'longtitude' : [lon]} }, 'ETA' : [seconds], 'state' : {'mission_id' : [mission_id], 'mission_state' : [the state] '}
+* payload: json: { 'current_time' : [%Y/%m/%d_%H:%M:%S], 'position' : {latitude' : [lat], 'longtitude' : [lon]}, 'destination' : { 'goal' {latitude' : [lat], 'longtitude' : [lon]}, 'waypoint' : {latitude' : [lat], 'longtitude' : [lon]} }, 'ETA' : [seconds], 'state' : {'mission_id' : [mission_id], 'mission_state' : [the state] ', 'mission_id' [id]}
 
 #### Mission request
 Request a new mission from the mission handler. Upon creating the request, a unique mission id will be created, which relates the mission to the request in subsequent communication.
 
-* topic: drone.[mission_id].mission_request
+* topic: drone.mission_request
 * exchange: drone
-* payload: json: {'destination' : {latitude' : [lat], 'longtitude' : [lon]}}
+* payload: json: {'mission_id' : [id], 'destination' : {latitude' : [lat], 'longtitude' : [lon]}}
