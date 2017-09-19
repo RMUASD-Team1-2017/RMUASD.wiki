@@ -13,3 +13,7 @@
 [[Risk Assessment|Risk Assessment]]  
 [[Web Application|Web Application]]  
 [[Docking Station|Docking Station]]  
+
+### Hardware
+[[Toradex VF61 SOC Board|VF61 board]]
+[[Serial Communication|Serial Communication]]
