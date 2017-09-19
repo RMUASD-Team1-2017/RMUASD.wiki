@@ -1,7 +1,11 @@
 # Table of Contents
 
+***
+
 ### Overview
 [[System Overview|System Overview]]
+
+***
 
 ### Management
 [[Guide to Git Flow|Guide to Git Flow]]  
@@ -9,10 +13,15 @@
 [[Setup|Setup]]  
 [[SORA Process|SORA Process]]
 
+***
+
 ### Program Elements
 [[Risk Assessment|Risk Assessment]]  
 [[Web Application|Web Application]]  
 [[Docking Station|Docking Station]]  
+
+***
+
 
 ### Hardware
 [[Toradex VF61 SOC Board|VF61 board]]
