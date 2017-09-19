@@ -16,5 +16,4 @@
 
 ### Hardware
 [[Toradex VF61 SOC Board|VF61 board]]
-
 [[Serial Communication|Serial Communication]]
