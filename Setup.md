@@ -36,6 +36,13 @@ Just run the make file in order to launch gazebo
 
     make posix_sitl_default gazebo
 
+if you want to change the home position, use environment variables.
+
+    export PX4_HOME_LAT=28.452386
+    export PX4_HOME_LON=-13.867138
+    export PX4_HOME_ALT=28.5
+    make posix gazebo
+
 # MavRos
 
 ## Install
