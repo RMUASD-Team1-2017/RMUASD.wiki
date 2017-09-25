@@ -10,5 +10,3 @@ Find the port and match it to CPU pin number [here](http://developer.toradex.com
 
 Pin 13 on the X16 iris header have the signal name 98.
 98 corresponds to the PTC1 CPU port, which corresponds to CPU pin 46.
-
-A python class to translate these will be made for convenience.
