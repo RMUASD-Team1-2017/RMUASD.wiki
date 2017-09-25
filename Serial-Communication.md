@@ -8,3 +8,16 @@ To setup the telemetry modules, a mission planner like APM (http://ardupilot.org
 This module is features with a ROS node implemented in python. This node handles simple UDP communication with the module. There is however some simple steps for connection in order for the module to connect correctly; a) connect the antenna, b) connect the battery, c) connect the USB cable. Start the node with roslaunch (for debug messages, set DEBUG to true in the python node).
 
 The module is tested and is able to send UDP packets to the server that runs the user interface (https://drone.stefanrvo.dk/). However, the modules retrieves a private IP address from the carrier (Telia-Telenor). So, at this moment, messaging to the module is not a possibility. 
+
+### Attach GSM Module as a GSM ppp modem
+For convenience and compability, it is possible to attach the GSM module as a normal ppp interface in Linux. This means, that it is possible to use like any other interface (e.g. Ethernet, wifi). To do that, follow these steps:
+
+#### Compile ppp kernel module.
+The normal kernel does not come with all the required kernel modules to run ppp. This you need to compile the needed modules (see [here](https://www.toradex.com/blog/how-to-use-gsm-3g-4g-in-embedded-linux-systems) and [http://developer.toradex.com/knowledge-base/build-u-boot-and-linux-kernel-from-source-code](here))
+
+for convienience, you can download modules for kernel 4.4.73 [here](https://github.com/RMUASD-Team1-2017/RMUASD/raw/master/modules.zip). Replace them with the existing modules.
+
+#### Setup
+Now you should setup the modem. You need to copy the files from setup/ppp to /etc/ppp on your device.
+Edit /etc/ppp/peers and use the right serial device
+Now you can start the connection using pon mobile-noauth. Exit using poff -a
