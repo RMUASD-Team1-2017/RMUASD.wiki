@@ -8,3 +8,4 @@ After Angstrøm was installed, we setup network and dns using systemd-networkd a
 
 We installed dropbear for ssh access.
 
+Pin lists can be seen here[Here](http://docs.toradex.com/100069-iris-datasheet.pdf)
