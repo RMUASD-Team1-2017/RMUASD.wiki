@@ -11,6 +11,10 @@ The module is tested and is able to send UDP packets to the server that runs the
 
 ### Attach GSM Module as a GSM ppp modem
 For convenience and compability, it is possible to attach the GSM module as a normal ppp interface in Linux. This means, that it is possible to use like any other interface (e.g. Ethernet, wifi). To do that, follow these steps:
+If you attach the module using this method, be sure to connect CTS and RTS as well as TX and RX. The LCP negtiation will fail otherwise!.
+As we need these lines, the module should be attached to Serial-B, see image below:
+
+![GSM serial setup](https://lh5.googleusercontent.com/LfGXBQ9AboVZM5Jq5WecyVQ_NZr3kYbM6zLPlKcEaoFNmvJtGeI8E8UWalPnBvNdFR0pUPs3LHIBgQw=w1920-h991)
 
 #### Compile ppp kernel module.
 The normal kernel does not come with all the required kernel modules to run ppp. This you need to compile the needed modules (see [here](https://www.toradex.com/blog/how-to-use-gsm-3g-4g-in-embedded-linux-systems) and [http://developer.toradex.com/knowledge-base/build-u-boot-and-linux-kernel-from-source-code](here))
