@@ -26,12 +26,22 @@ Now you should setup the modem. You need to copy the files from setup/ppp to /et
 Edit /etc/ppp/peers and use the right serial device
 Now you can start the connection using pon mobile-noauth. Exit using poff -a
 
-### Issues
+#### Issues
 Sometimes communication with the GSM module fails. This seems to be caused by some power issue, and can most of the time be fixed by unplugging GND and VCC and plugging them in with GND first followed by VCC. If VCC is plugged in first, the module startup seems to fail consistently.
 
 The issue may be related to insufficient power being supplied by the carrier board. The issue seems to be mostly migigated if the module gets power from the battery at the same time as from the board.
 
 
 
-### Speed
+#### Speed
 The GPRS speed seems to be approximately 10Kbit/s in both directions (tested with iperf3).
+
+#### Debugging GSM startup sequence.
+Since the startup for the GSM module is sometimes unreliable, some debug measures is implemented:
+* LED on pin 15:
+A LED can be attached between pin 15 and VCC (3.3V). The pin will be pulled low when a ppp connection have been established, and pulled high if the connection breaks.
+
+* LED on GSM TX
+A LED can be attached between the GSM modules TX pin (carrier board RX pin. Beware, the silkscreen on the GSM board have reversed TX/RX markings) and VCC (3.3V). This will cause the LED to flash when data is transmitted from the module to the carrier board. The expected behavior is that the led will flash for the first seconds after power on as the board sets up the pin. After about 30 seconds, the ppp connection will begin to be initialised, and you should see some flashing on the LED After the connection have been established, the LED should flash approximately every second. This is caused by an enabled service, which pings googles DNS service every second. When a ping respond arrives, the RX pin will transmit data.
+
+A video of a nominal startup sequence can be seen here: https://drive.google.com/file/d/0B2gnyToYzY49NElYTXpTR2dValk/view
