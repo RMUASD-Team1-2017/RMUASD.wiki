@@ -8,7 +8,9 @@ This is done by running the following git command
 This will download the repo and all the relevant git submodules
 
 To fetch the submodules run:
+
     git submodule init
+
     git submodule update
 This should start a cloning of the different submodules folders. 
 
@@ -19,6 +21,7 @@ You need to install some software...
 Mavros needs various geographic libraries, that can be installed by following the guide on [[this|https://geographiclib.sourceforge.io/html/install.html]] site.
 
 The messages for mavros can be downloaded with:
+
     sudo apt-get install ros-kinetic-geographic-msgs
 
 ### Gazebo
@@ -27,7 +30,9 @@ To compile the gazebo simulation you need.
 
 ## Run
 To run the simulation with appropriate MAVROS link, use the script located in the root of our github repository.
+
     ./start_uasd_sim
 
 To run the gcs software, source the gcs workspace and run  
+
     roslaunch aed_gcs_logic gcs.launch
