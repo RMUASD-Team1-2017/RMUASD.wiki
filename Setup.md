@@ -26,6 +26,7 @@ The messages for mavros can be downloaded with:
 
 ### Gazebo
 To compile the gazebo simulation you need.
+
     sudo apt-get install protobuf-compiler
 
 ## Run
