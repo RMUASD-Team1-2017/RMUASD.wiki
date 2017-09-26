@@ -29,5 +29,5 @@ To compile the gazebo simulation you need.
 To run the simulation with appropriate MAVROS link, use the script located in the root of our github repository.
     ./start_uasd_sim
 
-To run the gcs software, source the gcs workspace and run
+To run the gcs software, source the gcs workspace and run  
     roslaunch aed_gcs_logic gcs.launch
