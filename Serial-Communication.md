@@ -29,5 +29,9 @@ Now you can start the connection using pon mobile-noauth. Exit using poff -a
 ### Issues
 Sometimes communication with the GSM module fails. This seems to be caused by some power issue, and can most of the time be fixed by unplugging GND and VCC and plugging them in with GND first followed by VCC. If VCC is plugged in first, the module startup seems to fail consistently.
 
+The issue may be related to insufficient power being supplied by the carrier board. The issue seems to be mostly migigated if the module gets power from the battery at the same time as from the board.
+
+
+
 ### Speed
 The GPRS speed seems to be approximately 10Kbit/s in both directions (tested with iperf3).
