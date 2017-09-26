@@ -25,3 +25,9 @@ for convienience, you can download modules for kernel 4.4.73 [here](https://gith
 Now you should setup the modem. You need to copy the files from setup/ppp to /etc/ppp on your device.
 Edit /etc/ppp/peers and use the right serial device
 Now you can start the connection using pon mobile-noauth. Exit using poff -a
+
+### Issues
+Sometimes communication with the GSM module fails. This seems to be caused by some power issue, and can most of the time be fixed by unplugging GND and VCC and plugging them in with GND first followed by VCC. If VCC is plugged in first, the module startup seems to fail consistently.
+
+### Speed
+The GPRS speed seems to be approximately 10Kbit/s in both directions (tested with iperf3).
