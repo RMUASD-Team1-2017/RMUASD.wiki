@@ -23,6 +23,9 @@ Mavros needs various geographic libraries, that can be installed by following th
 The messages for mavros can be downloaded with:
 
     sudo apt-get install ros-kinetic-geographic-msgs
+You need to run the following script located in the mavros package located in mavros/scripts.
+
+    ./install_geographiclib_datasets.sh
 
 ### Gazebo
 To compile the gazebo simulation you need.
