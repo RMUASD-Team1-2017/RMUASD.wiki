@@ -44,7 +44,7 @@ The packet loss and round trip time to googles DNS servers (8.8.8.8) was tested 
 
 30624 packets transmitted, 30570 packets received, 0% packet loss
 
-round-trip min/avg/max = 444.819/650.421/6308.437 ms}))
+round-trip min/avg/max = 444.819/650.421/6308.437 ms
 
 
 #### Debugging GSM startup sequence.
