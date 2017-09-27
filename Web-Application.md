@@ -40,6 +40,7 @@ You can now access the server on 127.0.0.1:8000
 * Log of missions
 
 ### Topics:
+# Beware, the below section is outdated
 * Remember, the payload can have more information than described here, but it must have at least the described keys)
 * If no value is currently valid for some reason (like, no destination when the drone is in the docking station), just send null/None. 
 #### Drone status
