@@ -36,6 +36,17 @@ The issue may be related to insufficient power being supplied by the carrier boa
 #### Speed
 The GPRS speed seems to be approximately 10Kbit/s in both directions (tested with iperf3).
 
+#### Stability
+Apart from the issues of the start sequence, the connection seems to be quite stable.
+The packet loss and round trip time to googles DNS servers (8.8.8.8) was tested over a period of 8.5 hours, and gave the following results:
+
+--- 8.8.8.8 ping statistics ---
+
+30624 packets transmitted, 30570 packets received, 0% packet loss
+
+round-trip min/avg/max = 444.819/650.421/6308.437 ms}))
+
+
 #### Debugging GSM startup sequence.
 Since the startup for the GSM module is sometimes unreliable, some debug measures is implemented:
 * LED on pin 15:
