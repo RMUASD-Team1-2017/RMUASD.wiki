@@ -21,11 +21,11 @@ Say you want to do some work on the project, then you simply have to follow thes
 
 ## Make Branch
 Open a terminal and cd into the repository.
-Create a new branch by using the git command line tool, and give it the name iss<issue number>/simple_name.
+Create a new branch by using the git command line tool, and give it the name that fits the purpose.
 Remember to branch out from develop.
 
 ```bash
-git checkout -b iss10/test_issue develop
+git checkout -b fitting_name develop
 ```
 
 Do some work on your branch, adding and editing files.
