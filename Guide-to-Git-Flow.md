@@ -57,7 +57,7 @@ git commit -m "Changed this and that"
 The first time you push to the remote you need to do the following.
 Otherwise you can just do a regular 'git push'.
 ```bash
-git push --set-upstream origin iss10/test_issue
+git push --set-upstream origin fitting_name
 ```
 
 ## Merge feature back to develop
