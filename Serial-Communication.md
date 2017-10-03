@@ -56,3 +56,10 @@ A LED can be attached between pin 15 and VCC (3.3V). The pin will be pulled low 
 A LED can be attached between the GSM modules TX pin (carrier board RX pin. Beware, the silkscreen on the GSM board have reversed TX/RX markings) and VCC (3.3V). This will cause the LED to flash when data is transmitted from the module to the carrier board. The expected behavior is that the led will flash for the first seconds after power on as the board sets up the pin. After about 30 seconds, the ppp connection will begin to be initialised, and you should see some flashing on the LED After the connection have been established, the LED should flash approximately every second. This is caused by an enabled service, which pings googles DNS service every second. When a ping respond arrives, the RX pin will transmit data.
 
 A video of a nominal startup sequence can be seen here: https://drive.google.com/file/d/0B2gnyToYzY49NElYTXpTR2dValk/view
+
+
+## UART port usage:
+
+* UART_A (dev/ttyLP0) -- GPS module
+* UART_B (dev/ttyLP2) -- GSM module (Needs CTR/RTS)
+* UART_C (dev/ttyLP1) PX4 connection
