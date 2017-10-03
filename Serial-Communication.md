@@ -59,7 +59,6 @@ A video of a nominal startup sequence can be seen here: https://drive.google.com
 
 
 ## UART port usage:
-
-* UART_A (dev/ttyLP0) -- GPS module
+* UART_A (dev/ttyLP0) --  PX4 connection
 * UART_B (dev/ttyLP2) -- GSM module (Needs CTR/RTS)
-* UART_C (dev/ttyLP1) PX4 connection
+* UART_C (dev/ttyLP1) -- GPS module
