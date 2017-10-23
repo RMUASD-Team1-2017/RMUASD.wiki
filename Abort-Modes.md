@@ -11,8 +11,8 @@ It will also describe which features are currently implemented, and which are ye
 * Telemetry link is lost: GCS will request an RTL through GSM, which the OES then performs [ ].
 
 ### OES
-* Telemetry loss: if telemetry is lost for more than 20 seconds, the OES request a RTL [ ]
-* GSM loss: The OES monitors the network connectivity. If the GSM connection is lost but telemetry is still available, nothing is done. If network connectivity is available, but GCS connection is not, the GCS is assumed crashed and a RTLis triggered. [ ].
+* Telemetry loss: if telemetry is lost for more than 20 seconds, the OES request a RTL [*]
+* GSM loss: The OES monitors the network connectivity. If the GSM connection is lost but telemetry is still available, nothing is done. If network connectivity is available, but GCS connection is not, the GCS is assumed crashed and a RTL is triggered. [*].
 
 
 
