@@ -18,8 +18,8 @@ It will also describe which features are currently implemented, and which are ye
 
 ## GPS loss abort
 OES:
-If primary GPS is lost for more than 5 seconds, a landing is performed at the current postition [*]
-If the primary and secondary GPS disagrees with more than 15 m + 10 m/s, a landing on the current position is performed. [*]
+* If primary GPS is lost for more than 5 seconds, a landing is performed at the current postition [*]
+* If the primary and secondary GPS disagrees with more than 15 m + 10 m/s, a landing on the current position is performed. [*]
 
 ## Flight controller failure
 OES: if the flight controller failure is detected, a hard abort is performed by cutting motor power [ ]
