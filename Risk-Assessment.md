@@ -19,4 +19,4 @@ The overall concept for the risk metric is to add these two conditions together,
     risk_metric = weather_conditions + obstacle_conditions
 
 ## 3. Current Parameter Settings:
-The current value for 'max_operating_rain_intensity' is set to '13'
+The current value for `max_operating_rain_intensity` is set to `13`mm
