@@ -17,3 +17,6 @@ This takes into account the number of trees, the number of golfers, and the numb
 The overall concept for the risk metric is to add these two conditions together, and use the sum to assess flight risk. Therefore:
 
     risk_metric = weather_conditions + obstacle_conditions
+
+## 3. Current Parameter Settings:
+The current value for 'max_operating_rain_intensity' is set to '13'
