@@ -4,7 +4,7 @@ The following checks will be made:
 * The drone have a GPS fix on both its GPS's
 * The drone got a working GSM connection
 * The drone got a working MAVLINK connection to the flight controller.
-* The drone is within the geofence.
+* The drone is within the geofence, and geofence checking is operational.
 
 ## GCS
 * 
