@@ -24,6 +24,8 @@
 
 ***
 
+### Debugging
+[[Blink-and-debugging-LED's|Blink-and-debugging-LED's]]
 
 ### Hardware
 [[Toradex VF61 SOC Board|VF61 board]]
