@@ -13,7 +13,7 @@ Payload Length: 5
 
 In the debug mode, the toradex will control the colors of the rings using the rest of the bytes). The different debug modes will all change the arduino into debug mode, but they will only change the color of the specified ring.
 
-**Byte 3-5:** RGB color of the specified ring
+**Byte 3-5:** GRB color of the specified ring
 
 
 
