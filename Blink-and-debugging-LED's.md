@@ -9,7 +9,7 @@ Payload Length: 11
 
 Byte 1: I2C address (Arduino address: 0x08)
 
-Byte 2: Mode (0x00 : Blink mode, 0x01 : Rotate mode, 0x02 : Debug mode, the toradex will control the colors of the rings using the rest of the bytes)
+Byte 2: Mode (0x00 : Off, 0x01 : Blink mode, 0x02 : Rotate mode, 0x03 : Debug mode, the toradex will control the colors of the rings using the rest of the bytes)
 
 Byte 3-5 : RGB color of outer ring
 
