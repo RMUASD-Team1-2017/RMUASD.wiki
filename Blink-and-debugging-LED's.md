@@ -9,13 +9,12 @@ Payload Length: 11
 
 **Byte 1:** I2C address (Arduino address: 0x08)
 
-**Byte 2:** Mode (0x00 : Off, 0x01 : Blink mode, 0x02 : Rotate mode, 0x03 : Debug mode, the toradex will control the colors of the rings using the rest of the bytes)
+**Byte 2:** Mode (0x00 : Off, 0x01 : Blink mode, 0x02 : Rotate mode, 0x11 : Debug ring 1, 0x12 Debug ring 2, 0x13 : Debug ring 3)
 
-**Byte 3-5:** RGB color of outer ring
+In the debug mode, the toradex will control the colors of the rings using the rest of the bytes). The different debug modes will all change the arduino into debug mode, but they will only change the color of the specified ring.
 
-**Byte 6-8:** RGB color of middle ring
+**Byte 3-5:** RGB color of the specified ring
 
-**Byte 9-11:** RGB color of inner ring
 
 
 ### Debug colors
