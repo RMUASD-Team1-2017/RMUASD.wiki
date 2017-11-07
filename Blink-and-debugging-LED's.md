@@ -5,7 +5,7 @@ The for debugging purposes, the arduino is connected to the toradex board using 
 
 The protocol between the arduino and toradex is:
 
-Payload Length: 11
+Payload Length: 5
 
 **Byte 1:** I2C address (Arduino address: 0x08)
 
