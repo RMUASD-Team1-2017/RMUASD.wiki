@@ -1,5 +1,9 @@
 YELLOW : RX
+
 RED : TX
+
 GREEN : CTS
+
 BLUE : RTS
+
 BROWN : GND
