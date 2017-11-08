@@ -28,9 +28,13 @@ Payload Length: 4
 
 #### Read color of a ring:
 ** Set ring to read from **
+
 **Byte 1:** I2C address (Arduino address: 0x08)
+
 **Byte 2:** Ring (0x11 : Debug ring 1, 0x12 Debug ring 2, 0x13 : Debug ring 3)
+
 ** Read the color **
+
 ** Byte 1-3 ** Color RGB
 
 ### Debug colors
