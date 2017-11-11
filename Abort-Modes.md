@@ -11,8 +11,8 @@ There are three ways which we do an abort. 1st is RTL, return to launch site, wh
 
 ## Link loss abort:
 ### GCS
-- [ ] GSM link loss: If the OES stops sending heartbeats for 20 seconds, the GSM connection is assumed lost. The GCS sends a RTL command.
-- [ ]  Telemetry link is lost: GCS will request an RTL through GSM, which the OES then performs
+- [x] GSM link loss: If the OES stops sending heartbeats for 20 seconds, the GSM connection is assumed lost. The GCS sends a RTL command.
+- [x]  Telemetry link is lost: GCS will request an RTL through GSM, which the OES then performs
 
 ### OES
 - [x] Telemetry loss: if telemetry is lost for more than 20 seconds, the OES request a RTL.
@@ -32,3 +32,20 @@ OES: - [x] if the flight controller failure is detected, a hard abort is perform
 A hard abort(disarm or power cut) as well as a soft abort should be requestable through both GSM and 433 MHz
 - [x] OES (GSM):
 - [ ] GCS (433 MHz)
+
+## Geofence abort:
+- [x] Both the OES and GCS continuesly check that the drone does not breach the defined geofence. If a geofence breach is detected, the following actions are taken:
+- Breach > 1m: RTL
+- Breach > 20m: Land
+- Breach > 40m: Motor abort
+
+## Height abort:
+- [x] Both the OES and GCS continuesly check that the drone does fly above the allowed altitude. If this is detected, the following actions are taken:
+- Above 50m: RTL
+- Above 80m: LAND
+- Above 100m: Motor abort
+
+## Battery abort abort:
+Both the OES and GCS continuesly check that the battery voltage  does not drop below 3.5V per cell. If this is detected, the drone immediately changes to LAND mode 
+- [x] OES
+- [ ] GCS
