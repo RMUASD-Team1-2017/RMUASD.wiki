@@ -59,7 +59,8 @@ A video of a nominal startup sequence can be seen here: https://drive.google.com
 
 
 ## UART port usage:
-* UART_USB (/dev/ttyUSB0) -- PX4 connection
+* UART_B (/dev/ttyLP2) -- PX4 connection
+* USB_1 (/dev/ttyGSM) -- GSM module 
 * UART_A (dev/ttyLP0) --  Boot prompt, firmware upload etc.
-* UART_B (dev/ttyLP2) -- GSM module (Needs CTR/RTS)
-* UART_C (dev/ttyLP1) -- GPS module
+* USB_2 (dev/ttyGPS) -- GPS module
+* UART_C (/dev/ttyLP1) -- TELEM1 TX (communication from the telem1 radio link)
