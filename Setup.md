@@ -7,7 +7,7 @@ This is done by running the following git command
     git clone https://github.com/RMUASD-Team1-2017/RMUASD.git --recursive
 This will download the repo and all the relevant git submodules
 
-To fetch the submodules run:
+If you have cloned without --recursive, you can fetch the submodules by running:
 
     git submodule init
 
