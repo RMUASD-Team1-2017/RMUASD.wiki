@@ -21,4 +21,9 @@ The following states are currently implemented:
 ## Mission Mode
 The pixhawks own Mission mode is used for autonomous flight. It requires one to send a mission containing all the intended waypoints with latitude/longitude coordinates. Different actions can be taken for each waypoint, and we use the three main ones; takeoff (22), navigate (16), and land (21). 
 Each waypoint can take various parameters to alter the behaviour of the drone during the execution. These parameters can be found on the [[Mavlink Common Messages|http://mavlink.org/messages/common]] page. 
+After successfully sending a mission, the drone can be set to mission mode by changing its state to AUTO.MISSION. As soon as the drone is armed (also if it is done prior to setting the mode) the drone will try to execute the given mission.  
+The flow of the drone logic is to first clear whatever mission might be on the drone, and check that it is gone by requesting the mission afterwards and checking there is no waypoints. The reason is that the service return values (whether it was successfully sent or not) does not always seem to be right, therefore we need to do the check by requesting again. After clearing, the mission is sent and checked in the same manner. The drone is then armed, and the mode is set to AUTO.MISSION. 
+
+## Aborts
+It is possible to sent aborts
  
