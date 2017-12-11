@@ -26,4 +26,7 @@ The flow of the drone logic is to first clear whatever mission might be on the d
 
 ## Aborts
 It is possible to sent aborts
+
+## MAVROS
+To avoid sending/requesting parameters during flight, comment out lines 513 - 518 in param.cpp under plugins in MAVROS source code. 
  
